@@ -1,0 +1,9 @@
+העלה את התיקייה tdlib (עם שתי תתי-התיקיות) לשורש מאגר ה-GitHub של האפליקציה (אותו מקום שבו נמצאים Tevel27.apk ו-update.json), בענף main:
+
+  tdlib/arm64-v8a/libtdjson.so.gz     (10.0MB)
+  tdlib/armeabi-v7a/libtdjson.so.gz   (9.3MB)
+
+הכתובת שהאפליקציה מורידה ממנה:
+  https://raw.githubusercontent.com/bdikotest-cyber/Tevel27/main/tdlib/<abi>/libtdjson.so.gz
+
+חשוב: ההעלאה צריכה להיעשות לפני שמפיצים את ה-APK החדש, אחרת כניסה לטלגרם תציג "ההורדה נכשלה".
